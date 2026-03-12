@@ -107,7 +107,7 @@ namespace Parcial1Programacion1G2
     //clase hija de Vehiculo moto
     public class Moto : Vehiculo
     {
-        public int Cilindraje { get; set; }  // ← El atributo que pide el ejercicio
+        public int Cilindraje { get; set; }  // ← El atributo nuevo
 
         public Moto(string marca, string modelo, int anio, int cilindraje)
         : base(marca, modelo, anio)
